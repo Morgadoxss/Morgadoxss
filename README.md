@@ -33,5 +33,5 @@ real de trabalho ou dos estudos:
 ## Contato
 
 - **Portfólio:** https://portfolio-3wo6.onrender.com
-- **LinkedIn:** https://www.linkedin.com/in/guilherme-b-de-sousa-65332a324
+- **LinkedIn:** https://www.linkedin.com/in/guilherme-broggio-de-sousa-65332a324
 - **E-mail:** guibroggio@gmail.com
