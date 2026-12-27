@@ -16,12 +16,13 @@ real de trabalho ou dos estudos:
 
 | Projeto | O que é | Site |
 | --- | --- | --- |
-| **VagaCerta** | Adaptação de currículo com IA e busca de vagas | https://vagacerta-preview.onrender.com |
-| **Tá Barato?** | Comparação e monitoramento de preços com alertas | https://monitor-de-precos-k6j7.onrender.com |
-| **HelpDesk Pro** | Chamados de suporte com SLA e dashboard estilo Power BI | https://helpdesk-pro-t2xi.onrender.com |
-| **Gestão de Estoque** | Compras, estoque, expedição e notas fiscais de entrada | https://gestao-de-estoque-2pc6.onrender.com |
-| **Controle Financeiro** | Finanças pessoais em Python (FastAPI + SQLite) com dashboard | https://controle-financeiro-yipv.onrender.com |
-| **AutoPrime Veículos** | Concessionária full-stack: React/TypeScript + Python + SQL | https://concessionaria-971d.onrender.com |
+| **FluentIA** | Plataforma de inglês e espanhol com IA, áudios neurais e PWA | https://morgadoxss.github.io/fluentia/ |
+| **VagaCerta** | Adaptação de currículo com IA e busca de vagas | https://morgadoxss.github.io/vagacerta-preview/ |
+| **Tá Barato?** | Comparação e monitoramento de preços com alertas | https://morgadoxss.github.io/monitor-de-precos/ |
+| **HelpDesk Pro** | Chamados de suporte com SLA e dashboard estilo Power BI | https://morgadoxss.github.io/helpdesk-pro/ |
+| **Gestão de Estoque** | Compras, estoque, expedição e notas fiscais de entrada | https://morgadoxss.github.io/gestao-de-estoque/ |
+| **Controle Financeiro** | Finanças pessoais em Python (FastAPI + SQLite) com dashboard | https://morgadoxss.github.io/controle-financeiro/ |
+| **AutoPrime Veículos** | Concessionária full-stack: React/TypeScript + Python + SQL | https://morgadoxss.github.io/concessionaria/ |
 
 ## Tecnologias que uso
 
@@ -32,6 +33,6 @@ real de trabalho ou dos estudos:
 
 ## Contato
 
-- **Portfólio:** https://portfolio-3wo6.onrender.com
+- **Portfólio:** https://morgadoxss.github.io/portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/guilherme-broggio-de-sousa-65332a324
 - **E-mail:** guibroggio@gmail.com
