@@ -7,31 +7,34 @@ em **Excel e Power Query**, sistemas como **Office 365, SAP, JDE Edwards e
 Bling**, e desenvolvimento web com **React, TypeScript, Node e Python**.
 
 Estou em busca de uma **oportunidade de estágio em TI ou Dados** —
-disponível para estágio presencial em Suzano/SP e região, com início imediato.
+disponível para estágio presencial em Suzano/SP e região, híbrido ou remoto,
+com início imediato.
 
 ## Meus projetos
 
-Sistemas completos, no ar e com código aberto. Cada um nasceu da minha rotina
-real de trabalho ou dos estudos:
+7 sistemas completos no ar pelo **GitHub Pages**, testáveis agora e com código
+aberto — cada repositório traz estudo de caso (*Problema → O que eu fiz →
+Resultado*) e print real:
 
-| Projeto | O que é | Site |
+| Projeto | Problema resolvido | Site (no ar) |
 | --- | --- | --- |
-| **VagaCerta** | Adaptação de currículo com IA e busca de vagas | https://vagacerta-preview.onrender.com |
-| **Tá Barato?** | Comparação e monitoramento de preços com alertas | https://monitor-de-precos-k6j7.onrender.com |
-| **HelpDesk Pro** | Chamados de suporte com SLA e dashboard estilo Power BI | https://helpdesk-pro-t2xi.onrender.com |
-| **Gestão de Estoque** | Compras, estoque, expedição e notas fiscais de entrada | https://gestao-de-estoque-2pc6.onrender.com |
-| **Controle Financeiro** | Finanças pessoais em Python (FastAPI + SQLite) com dashboard | https://controle-financeiro-yipv.onrender.com |
-| **AutoPrime Veículos** | Concessionária full-stack: React/TypeScript + Python + SQL | https://concessionaria-971d.onrender.com |
+| **VagaCerta** | Adaptação de currículo com IA automática, vagas reais e alertas por e-mail (Supabase) | https://morgadoxss.github.io/vagacerta-preview/ |
+| **FluentIA** | Inglês e espanhol para brasileiros: 285 lições, duas vozes e tutor de IA (Supabase) | https://morgadoxss.github.io/fluentia/ |
+| **Gestão de Estoque** | Rotina real da Nadir: compras, estoque, expedição e NFs com dashboard estilo Power BI | https://morgadoxss.github.io/gestao-de-estoque/ |
+| **HelpDesk Pro** | Rotina real da Sniper: chamados sem prioridade viram fila com SLA e métricas | https://morgadoxss.github.io/helpdesk-pro/ |
+| **Tá Barato?** | Comparação de preços entre lojas, histórico em gráfico e alertas de queda | https://morgadoxss.github.io/monitor-de-precos/ |
+| **Controle Financeiro** | Receitas, despesas, meta mensal e exportação CSV em Python (FastAPI + SQLite) | https://morgadoxss.github.io/controle-financeiro/ |
+| **AutoPrime Veículos** | Projeto da UMC refeito full-stack: React/TS + Python/FastAPI + SQL | https://morgadoxss.github.io/concessionaria/ |
 
 ## Tecnologias que uso
 
-- **Dados & BI:** Power BI, Dashboards, Power Query, Excel, SQL
+- **Dados & BI:** Power BI, Dashboards, Power Query, Excel, SQL, PostgreSQL
 - **Desenvolvimento:** Python, Java, C++, React, TypeScript, Node
-- **Sistemas & ERPs:** Office 365, SAP, JDE Edwards, Bling
+- **Cloud & Sistemas:** Supabase, Git/GitHub, Office 365, SAP, JDE Edwards, Bling
 - **Idiomas:** inglês e espanhol intermediários
 
 ## Contato
 
-- **Portfólio:** https://portfolio-3wo6.onrender.com
+- **Portfólio:** https://morgadoxss.github.io/portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/guilherme-broggio-de-sousa-65332a324
 - **E-mail:** guibroggio@gmail.com
